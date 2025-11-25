@@ -1,6 +1,7 @@
 # Finfactor Pokédex – Coding Challenge
+Live Demo of the Project Deployed on Render : https://finfactor-pokedex.onrender.com/
 
-This is a small Pokémon search engine (Pokédex) built as part of the Finfactor Software Engineer coding challenge.
+This is a small Pokemon search engine (Pokedex) built as part of the Finfactor Software Engineer coding challenge.
 
 It has **two components in one project**:
 
