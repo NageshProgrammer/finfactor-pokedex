@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Finfactor Pokédex</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Pokedex</h1>
+        <p>Search for a Pokemon and explore its stats & traits.</p>
+      </header>
+
+      <main class="app-main">
+        <form id="search-form" class="search-bar">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Enter Pokémon name (e.g., pikachu)"
+            aria-label="Pokemon name"
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <div id="status" class="status subtle">
+          Try searching for “pikachu”, “charizard” or “bulbasaur”.
+        </div>
+
+        <section id="results"></section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
